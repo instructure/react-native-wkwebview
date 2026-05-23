@@ -1672,7 +1672,7 @@ inquirer@^0.12.0:
     strip-ansi "^3.0.0"
     through "^2.3.6"
 
-invariant@^2.1.0, invariant@^2.2.0:
+invariant@^2.2.0:
   version "2.2.2"
   resolved "https://registry.yarnpkg.com/invariant/-/invariant-2.2.2.tgz#9e1f56ac0acdb6bf303306f338be3b204ae60360"
   dependencies:
@@ -2477,14 +2477,10 @@ react-devtools-core@^2.0.8:
     shell-quote "^1.6.1"
     ws "^2.0.3"
 
-react-native-cookies@^2.0.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/react-native-cookies/-/react-native-cookies-2.0.0.tgz#82726d1b9a7e2dc3c38a6bc456dba1fa6ba50bcf"
-  dependencies:
-    invariant "^2.1.0"
-
-"react-native-wkwebview-reborn@file:../":
-  version "1.4.0"
+react-native-wkwebview-reborn@1.22.0:
+  version "1.22.0"
+  resolved "https://registry.yarnpkg.com/react-native-wkwebview-reborn/-/react-native-wkwebview-reborn-1.22.0.tgz#f870d0f409d30783265f4a2a3ff91d23991b3128"
+  integrity sha512-Xl7S0azWfGyVK0HhweOoXC6j5gLN41ch+npJVXbJYQsJBl4k2Dj/5Nw1S9/aKTcnaJg/2HPsDd+WfHtGO8HvRQ==
   dependencies:
     fbjs "^0.8.3"
 
